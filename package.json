@@ -18,6 +18,9 @@
   "homepage": "https://github.com/Shushanik01/API-Endpoints-with-express.js#readme",
   "description": "",
   "dependencies": {
-    "express": "^5.2.1"
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongodb": "^7.0.0",
+    "mongoose": "^9.1.4"
   }
 }
